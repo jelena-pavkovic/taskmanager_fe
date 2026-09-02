@@ -74,6 +74,11 @@ npm run start
 
 ---
 
+
 ## 👩‍💻 Autor
 
 [jelena-pavkovic](https://github.com/jelena-pavkovic)
+
+## Status
+
+Školski projekat.
